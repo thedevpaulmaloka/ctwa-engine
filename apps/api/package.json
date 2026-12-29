@@ -1,0 +1,15 @@
+{
+  "name": "@ctwa/api",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch --env-file-if-exists=../../.env src/server.ts",
+    "typecheck": "tsc"
+  },
+  "dependencies": {
+    "@ctwa/config": "workspace:*",
+    "@hono/node-server": "^2.2.0",
+    "hono": "^5.0.6"
+  }
+}
