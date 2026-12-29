@@ -11,6 +11,8 @@ describe("loadConfig", () => {
   it("coerces a numeric string to a port number", () => {
     expect(loadConfig({ PORT: "2000" })).toEqual({ PORT: 2000 });
     expect(loadConfig({ PORT: "8080" })).toEqual({ PORT: 8080 });
+    expect(loadConfig({ PORT: "1" })).toEqual({ PORT: 1 });
+    expect(loadConfig({ PORT: "65535" })).toEqual({ PORT: 65535 });
   });
 
   it("throws a readable error for invalid ports", () => {
